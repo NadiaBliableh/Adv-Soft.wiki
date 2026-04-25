@@ -16,8 +16,8 @@ The platform provides:
 ## Team
 | Name | Role |
 |------|------|
-| Nadia Bliableh | Auth, Route Estimation, Alerts, External APIs, Docker |
-| Walaa | Incidents, Reports, Database Schema |
+| Nadia Blaibleh | Auth, Route Estimation, Alerts, External APIs, Docker |
+| Walaa AbuJafar | Incidents, Reports, Database Schema |
 
 ## Quick Links
 - [[Architecture]]
