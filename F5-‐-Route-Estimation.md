@@ -1,4 +1,4 @@
-# 5. Route Estimation & Mobility Intelligence
+# Route Estimation & Mobility Intelligence
 
 ## Description
 Wasel provides intelligent route estimation between two GPS coordinates. The estimated duration accounts for active incidents and weather conditions along the route.
