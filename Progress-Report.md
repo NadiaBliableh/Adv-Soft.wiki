@@ -37,5 +37,5 @@
 
 | Name | Contribution |
 |------|-------------|
-| Nadia Blaهbleh | Auth, Route Estimation, Alerts, External APIs, Docker, Wiki |
-| Walaa AbuJafar| Incidents, Reports, Database Schema |
+| Nadia Blaibleh | Auth, Route Estimation, Alerts, External APIs, Docker, Wiki |
+| Walaa Abu Jafar| Incidents, Reports, Database Schema |
