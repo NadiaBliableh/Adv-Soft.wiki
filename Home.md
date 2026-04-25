@@ -103,7 +103,7 @@ Manages MySQL database connections, queries, and transactions.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![API Dog](https://img.shields.io/badge/API_Dog-FF6B35?style=for-the-badge&logo=postman&logoColor=white)
+![API Dog](https://img.shields.io/badge/API_Dog-4A90D9?style=for-the-badge&logo=apidog&logoColor=white)
 
 ---
 
