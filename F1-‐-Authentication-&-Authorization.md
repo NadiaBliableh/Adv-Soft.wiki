@@ -1,4 +1,4 @@
-# 1. Authentication & Authorization
+# Authentication & Authorization
 
 ## Description
 Wasel uses JWT-based authentication with access and refresh tokens. Three user roles control access to different parts of the system.
