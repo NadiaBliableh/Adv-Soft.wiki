@@ -1,4 +1,4 @@
-# 2. Checkpoint Management
+# Checkpoint Management
 
 ## Description
 Wasel maintains a centralized registry of all military and civilian checkpoints across the West Bank. Each checkpoint tracks its current operational status and location.
