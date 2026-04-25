@@ -1,4 +1,4 @@
-# 4. Crowdsourced Reports
+# Crowdsourced Reports
 
 ## Description
 Citizens can submit real-time mobility disruption reports. The system includes duplicate detection, community voting, confidence scoring, and a full moderation workflow.
