@@ -49,43 +49,47 @@ Users subscribe to regional alerts by area and category. Verified incidents auto
 Full containerized deployment with docker-compose including app container and MySQL container.
 
 ---
-
 ## Project Architecture
+
 The backend follows a layered architecture designed for scalability, security, and clean separation of concerns.
-Overall Flow
+
+### Overall Flow
+\```
 Client → Routes → Middleware → Controllers → Database / External APIs → Response
+\```
 
-Architecture Layers
-1 — Routes Layer
+### Architecture Layers
+
+#### 1 — Routes Layer
 Defines API endpoints and handles incoming HTTP requests.
-📁 /routes
-2 — Middleware Layer
+📁 `/routes`
+
+#### 2 — Middleware Layer
 Handles cross-cutting concerns:
+- **JWT Authentication** — verifies user identity on every request
+- **Helmet** — adds security headers
+- **Rate Limiting** — prevents abuse and DDoS
 
-JWT Authentication — verifies user identity on every request
-Helmet — adds security headers
-Rate Limiting — prevents abuse and DDoS
+📁 `/middleware`
 
-📁 /middleware
-3 — Controllers Layer
-Processes requests, validates input, and executes business logic. Acts as the bridge between routes and data/services.
-📁 /controllers
-4 — Data Layer
+#### 3 — Controllers Layer
+Processes requests, validates input, and executes business logic.
+📁 `/controllers`
+
+#### 4 — Data Layer
 Manages MySQL database connections, queries, and transactions.
-📁 /config
-5 — External Services Layer
+📁 `/config`
 
-OSRM API → routing and navigation
-OpenWeatherMap API → weather data
+#### 5 — External Services Layer
+- **OSRM API** → routing and navigation
+- **OpenWeatherMap API** → weather data
 
-
-Architecture Highlights
-
-Clear separation between layers improves maintainability
-Middleware ensures centralized security and request handling
-Controllers keep business logic organized and reusable
-External APIs extend functionality without complicating core logic
-Scalable structure suitable for production environments
+### Architecture Highlights
+- Clear separation between layers improves maintainability
+- Middleware ensures centralized security and request handling
+- Controllers keep business logic organized and reusable
+- External APIs extend functionality without complicating core logic
+- Scalable structure suitable for production environments
 
 ---
 
