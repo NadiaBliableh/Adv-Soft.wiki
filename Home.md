@@ -109,7 +109,8 @@ WASEL-PALESTINE-API/
 
 ## Database ERD
 
-*(Upload ERD image here)*
+<img width="817" height="1144" alt="ERD_WASEL" src="https://github.com/user-attachments/assets/619e7434-fbd5-4489-a980-d50ddab247b1" />
+
 
 ---
 
