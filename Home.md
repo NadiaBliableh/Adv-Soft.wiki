@@ -1,6 +1,6 @@
 #  Welcome to Wasel Palestine Wiki! 🗺️
-<img width="1672" height="941" alt="ChatGPT Image Apr 25, 2026, 09_06_40 PM" src="https://github.com/user-attachments/assets/2bf2ec87-3e64-4511-b215-8d8f0047c0fa" />
 
+<img width="1672" height="941" alt="ChatGPT Image Apr 25, 2026, 09_19_25 PM" src="https://github.com/user-attachments/assets/1eb0f98e-0479-444e-82d3-cea93eba0118" />
 
 ## Overview
 
