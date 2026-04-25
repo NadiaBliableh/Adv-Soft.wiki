@@ -4,44 +4,28 @@
 Wasel Palestine follows a layered RESTful architecture built on Node.js + Express.js.
 
 ## Architecture Diagram
-Client (API-Dog / Mobile App / Web)
-↓
-Express.js Application
-┌─────────────────────────────┐
-│  Rate Limiter + Helmet      │
-│  JWT Authentication         │
-│  CORS                       │
-└─────────────────────────────┘
-↓
-┌─────────────────────────────┐
-│         Routes              │
-│  /api/v1/auth               │
-│  /api/v1/incidents          │
-│  /api/v1/reports            │
-│  /api/v1/routes             │
-│  /api/v1/alerts             │
-└─────────────────────────────┘
-↓
-┌─────────────────────────────┐
-│       Controllers           │
-│  Business Logic Layer       │
-└─────────────────────────────┘
-↓
-┌──────────────┬──────────────┐
-│   MySQL DB   │External APIs │
-│  (Sequelize  │  OSRM        │
-│  + Raw SQL)  │  OpenWeather │
-└──────────────┴──────────────┘
+
+**Request Flow:**
+
+`Client` → `Express.js` → `Middleware (JWT + RateLimit + Helmet)` → `Routes` → `Controllers` → `MySQL DB`
+
+**External Services:**
+
+`Controllers` → `routingService.js` → `OSRM API`
+
+`Controllers` → `weatherService.js` → `OpenWeatherMap API`
 
 ## Project Structure
-src/
-├── config/         # Database and Redis config
-├── controllers/    # Business logic
-├── middleware/     # Auth, rate limiting, error handling
-├── models/         # Sequelize ORM models
-├── routes/         # API route definitions
-├── services/       # External API integrations
-└── db/             # SQL schema and migrations
+
+| Folder | Purpose |
+|--------|---------|
+| `src/config/` | Database and Redis configuration |
+| `src/controllers/` | Business logic for each feature |
+| `src/middleware/` | Auth, rate limiting, error handling |
+| `src/models/` | Sequelize ORM models |
+| `src/routes/` | API route definitions |
+| `src/services/` | External API integrations |
+| `src/db/` | SQL schema and seed data |
 
 ## Tech Stack Justification
 
@@ -59,4 +43,4 @@ src/
 - **JWT** — Access token (15min) + Refresh token (7 days)
 - **bcrypt** — Password hashing with salt rounds 12
 - **Rate Limiting** — 100 requests per 15 minutes
-- **Role-based Authorization** — citizen / moderator / admi
+- **Role-based Authorization** — citizen / moderator / admin
