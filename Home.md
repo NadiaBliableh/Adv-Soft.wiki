@@ -50,9 +50,51 @@ Full containerized deployment with docker-compose including app container and My
 
 ---
 
-## Project Architecture
+## Project Architecture:
 
-Client → Express.js → Middleware (JWT + RateLimit + Helmet) → Routes → Controllers → MySQL DB → OSRM API → OpenWeatherMap API
+The backend system follows a layered architecture designed for scalability, security, and clean separation of concerns. Each layer is responsible for a specific role, while external services are integrated seamlessly to extend system capabilities.
+
+Architecture Layers
+* Routes Layer
+
+Defines API endpoints and handles incoming HTTP requests.
+Located in /routes.
+
+* Middleware Layer
+
+Handles cross-cutting concerns such as:
+
+Authentication using JWT
+Security using Helmet
+Rate limiting to prevent abuse
+
+Located in /middleware.
+
+* Controllers Layer
+
+Processes requests, validates input, and executes business logic.
+Acts as the bridge between routes and data/services.
+Located in /controllers.
+
+* Data Layer
+
+Manages MySQL database connections, queries, and transactions.
+Located in /config.
+
+* External Services Layer
+
+Handles integration with third-party APIs:
+
+OSRM API → for routing and navigation
+OpenWeatherMap API → for weather data
+Overall Flow
+Client → Routes → Middleware → Controllers → Database / External APIs → Response
+Architecture Highlights
+Clear separation between layers improves maintainability
+Middleware ensures centralized security and request handling
+Controllers keep business logic organized and reusable
+External APIs extend functionality without complicating core logic
+Scalable structure suitable for production environments
 
 ---
 
