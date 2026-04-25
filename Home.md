@@ -54,9 +54,9 @@ Full containerized deployment with docker-compose including app container and My
 The backend follows a layered architecture designed for scalability, security, and clean separation of concerns.
 
 ### Overall Flow
-\```
+\``
 Client → Routes → Middleware → Controllers → Database / External APIs → Response
-\```
+\``
 
 ### Architecture Layers
 
