@@ -118,6 +118,7 @@ Node.js also provides a rich ecosystem (npm), fast JSON handling, and excellent 
 ---
 
 ## File Structure
+```
 WASEL-PALESTINE-API/
 │
 ├── src/
@@ -141,6 +142,7 @@ WASEL-PALESTINE-API/
 ├── api-dog-collection.json  # API documentation export
 ├── README.md           # Project documentation
 └── index.js            # Application entry point
+```
 
 ---
 
