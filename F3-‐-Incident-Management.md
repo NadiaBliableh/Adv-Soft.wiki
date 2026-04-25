@@ -1,4 +1,4 @@
-# 3. Incident Management
+# Incident Management
 
 ## Description
 Road incidents are categorized by type and severity. Authorized moderators can create, verify, update, and close incidents. Every status change is recorded in the incident history for full auditability.
